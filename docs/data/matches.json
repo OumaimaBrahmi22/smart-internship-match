@@ -1,1 +1,1966 @@
-
+{
+  "generated_at": "2026-12-01T11:21:34Z",
+  "n_offers": 74,
+  "offers": [
+    {
+      "id": 5845197482413247995,
+      "source": "Jooble",
+      "title": "Stage - Diagnostic des décharges partielles par intelligence artificielle (Python) F/H",
+      "company": "AL7925 Grid Solutions SAS",
+      "location": "Villeurbanne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "responsibilities": [
+        "Applying ML methods to automate and reliable information extraction",
+        "Working within the research department on partial discharge diagnostics"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 80.0,
+      "coverage": 1.0,
+      "matched": [
+        "Python",
+        "Machine Learning"
+      ],
+      "gaps": []
+    },
+    {
+      "id": -2099395401532311646,
+      "source": "Jooble",
+      "title": "Développeur IA - Stage - F/H",
+      "company": "Atos",
+      "location": "Metz",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Python"
+      ],
+      "responsibilities": [
+        "design frugal AI solutions for energy and industrial systems",
+        "develop machine learning and deep learning models",
+        "anomaly detection",
+        "proofs of concept"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 80.0,
+      "coverage": 1.0,
+      "matched": [
+        "Python"
+      ],
+      "gaps": []
+    },
+    {
+      "id": 813049220894397721,
+      "source": "Jooble",
+      "title": "Développeur IA - Stage - F/H",
+      "company": "Atos",
+      "location": "Strasbourg",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "machine learning"
+      ],
+      "responsibilities": [
+        "evaluate and improve existing machine learning algorithms for predictive maintenance of energy-producing equipment",
+        "develop models",
+        "build an MVP interface for internal and partner testing",
+        "estimate business..."
+      ],
+      "experience_required": "final year of engineering studies",
+      "compensation_mentioned": "",
+      "score": 80.0,
+      "coverage": 1.0,
+      "matched": [
+        "Machine Learning"
+      ],
+      "gaps": []
+    },
+    {
+      "id": 3806705724168878401,
+      "source": "Jooble",
+      "title": "Stage - Machine Learning for parameters mapping automation f/m - Strategic Student Program",
+      "company": "",
+      "location": "Villeurbanne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "machine learning"
+      ],
+      "responsibilities": [],
+      "experience_required": "Proven experience with machine learning",
+      "compensation_mentioned": "",
+      "score": 80.0,
+      "coverage": 1.0,
+      "matched": [
+        "Machine Learning"
+      ],
+      "gaps": []
+    },
+    {
+      "id": 2168926129670769128,
+      "source": "Jooble",
+      "title": "Stage - Data Scientist / Data Analyst (H/F)",
+      "company": "Sézane",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "NLP"
+      ],
+      "responsibilities": [
+        "run ad hoc analyses",
+        "maintain dashboards and reports",
+        "support marketing measurement",
+        "build, fine-tune and deploy a product embeddings NLP engine"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 70.0,
+      "coverage": 1.0,
+      "matched": [
+        "SQL",
+        "Python",
+        "Machine Learning",
+        "NLP"
+      ],
+      "gaps": []
+    },
+    {
+      "id": -4894437256491844215,
+      "source": "Jooble",
+      "title": "Stage - Data Scientist / Data Analyst (H/F)",
+      "company": "Sézane",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "NLP"
+      ],
+      "responsibilities": [
+        "Developing the product embeddings engine using NLP"
+      ],
+      "experience_required": "M2-level master's degree",
+      "compensation_mentioned": "",
+      "score": 60.0,
+      "coverage": 1.0,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": []
+    },
+    {
+      "id": 2664107373917623394,
+      "source": "Jooble",
+      "title": "Consultant(e) Data - Product Manager BI (H/F/NB)",
+      "company": "Trimane",
+      "location": "Puteaux, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Cloud",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP"
+      ],
+      "responsibilities": [
+        "Carry the data business vision on its perimeter and contribute to its definition"
+      ],
+      "experience_required": "5 years",
+      "compensation_mentioned": "",
+      "score": 50.0,
+      "coverage": 0.75,
+      "matched": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP"
+      ],
+      "gaps": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": 8558438288606069063,
+      "source": "Jooble",
+      "title": "Stage - Ingénieur(e) R&D - Intelligence Artificielle",
+      "company": "Ginger Burgeap",
+      "location": "Lyon",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "PyTorch",
+        "Traitement/Analyse"
+      ],
+      "responsibilities": [
+        "Conceiving methods based on Deep Learning models (Transformers multimodaux, LLM, Vision-Language Models, ...)"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 44.0,
+      "coverage": 0.6,
+      "matched": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "gaps": [
+        "PyTorch",
+        "Traitement/Analyse"
+      ]
+    },
+    {
+      "id": 161689465714893042,
+      "source": "Jooble",
+      "title": "Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d)",
+      "company": "Decathlon Digital FR",
+      "location": "Nantes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Python",
+        "SQL",
+        "LLMs",
+        "RAG",
+        "LangGraph"
+      ],
+      "responsibilities": [
+        "help design and scale an agentic AI decision-support assistant for store teams",
+        "building multi-source data pipelines",
+        "agent workflows",
+        "a conversational interface",
+        "an evaluation framework"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 40.0,
+      "coverage": 0.6,
+      "matched": [
+        "Python",
+        "SQL",
+        "RAG"
+      ],
+      "gaps": [
+        "LLMs",
+        "LangGraph"
+      ]
+    },
+    {
+      "id": 2655489647561972389,
+      "source": "Jooble",
+      "title": "Stage -Data Engineer F/H",
+      "company": "ORANGE BUSINESS",
+      "location": "Rhône (69)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Talend",
+        "Python"
+      ],
+      "responsibilities": [
+        "Design and maintain ETL/ELT data pipelines for data extraction and control"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 40.0,
+      "coverage": 0.5,
+      "matched": [
+        "Python"
+      ],
+      "gaps": [
+        "Talend"
+      ]
+    },
+    {
+      "id": -5327178092888153335,
+      "source": "Jooble",
+      "title": "STAGE - Data Analytics and Visualization Engineer Python F/H",
+      "company": "Thales Dms France Sas",
+      "location": "Élancourt, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Python",
+        "AI generative prompts"
+      ],
+      "responsibilities": [],
+      "experience_required": "minimum of 5 months",
+      "compensation_mentioned": "",
+      "score": 40.0,
+      "coverage": 0.5,
+      "matched": [
+        "Python"
+      ],
+      "gaps": [
+        "AI generative prompts"
+      ]
+    },
+    {
+      "id": -697844555381574896,
+      "source": "Jooble",
+      "title": "Stage Architecture Système : Machine learning et Optimisation Bayésienne Multi-Objectifs F/H",
+      "company": "MBDA France",
+      "location": "Le Plessis-Robinson, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "machine learning",
+        "statistics",
+        "algorithmic knowledge",
+        "Python"
+      ],
+      "responsibilities": [
+        "studying and implementing advanced optimization techniques",
+        "multi-objective Bayesian optimization"
+      ],
+      "experience_required": "Python proficiency",
+      "compensation_mentioned": "",
+      "score": 40.0,
+      "coverage": 0.5,
+      "matched": [
+        "Machine Learning",
+        "Python"
+      ],
+      "gaps": [
+        "statistics",
+        "algorithmic knowledge"
+      ]
+    },
+    {
+      "id": 3455492878328226720,
+      "source": "Jooble",
+      "title": "Stage - Data Scientist - Machine Learning & Signaux physiologiques (H/F)",
+      "company": "Withings",
+      "location": "Issy-les-Moulineaux, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "signal processing",
+        "machine learning"
+      ],
+      "responsibilities": [
+        "design and develop signal processing and machine learning algorithms",
+        "validate algorithms to extract physiological and medical information",
+        "optimize algorithms for embedded implementation",
+        "explore real user scenarios"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 40.0,
+      "coverage": 0.5,
+      "matched": [
+        "Machine Learning"
+      ],
+      "gaps": [
+        "signal processing"
+      ]
+    },
+    {
+      "id": 4287039202158067399,
+      "source": "Jooble",
+      "title": "Consultant(e) Data - Talend (DI & ESB) (H/F/NB)",
+      "company": "Trimane",
+      "location": "Puteaux, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Talend DI/ESB",
+        "Cloud",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "methodological aspects"
+      ],
+      "responsibilities": [
+        "working on strategic data and integration issues for clients"
+      ],
+      "experience_required": "more than 5 years (excluding internship and alternance)",
+      "compensation_mentioned": "",
+      "score": 33.33,
+      "coverage": 0.5,
+      "matched": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP"
+      ],
+      "gaps": [
+        "Talend DI/ESB",
+        "Cloud",
+        "methodological aspects"
+      ]
+    },
+    {
+      "id": 9121412085091336941,
+      "source": "Jooble",
+      "title": "Machine Learning & AI Internship",
+      "company": "Pennylane",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "reinforcement learning",
+        "calibrated"
+      ],
+      "responsibilities": [
+        "fine-tuning VLMs",
+        "supervision from e-invoices",
+        "reinforcement learning with verifiable rewards"
+      ],
+      "experience_required": "final year of a Master's degree or engineering school in machine learning, computer science, statistics or applied mathematics",
+      "compensation_mentioned": "",
+      "score": 30.0,
+      "coverage": 0.5,
+      "matched": [
+        "Reinforcement Learning"
+      ],
+      "gaps": [
+        "calibrated"
+      ]
+    },
+    {
+      "id": 4440953853880985295,
+      "source": "Jooble",
+      "title": "Ingénieur de recherche Science des données juridiques",
+      "company": "UNIVERSITE PARIS 1 PANTHEON SORBONNE",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "LLM",
+        "NLP"
+      ],
+      "responsibilities": [],
+      "experience_required": "significant experience from a stage or alternance",
+      "compensation_mentioned": "",
+      "score": 30.0,
+      "coverage": 0.5,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "LLM"
+      ]
+    },
+    {
+      "id": -5226281116327611158,
+      "source": "Jooble",
+      "title": "Data Engineer / Sciences : RAG NLP LLM",
+      "company": "ALTEN",
+      "location": "Boulogne-Billancourt",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Data Science",
+        "NLP",
+        "RAG",
+        "LLM"
+      ],
+      "responsibilities": [
+        "design, develop, and deploy advanced solutions in natural language processing"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 30.0,
+      "coverage": 0.5,
+      "matched": [
+        "NLP",
+        "RAG"
+      ],
+      "gaps": [
+        "Data Science",
+        "LLM"
+      ]
+    },
+    {
+      "id": -2647890835305740008,
+      "source": "Jooble",
+      "title": "Data Scientist IA & Machine Learning H/F",
+      "company": "",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "NLP",
+        "LLM"
+      ],
+      "responsibilities": [
+        "Conceive Data Science projects",
+        "Manage the Data Science project lifecycle",
+        "Data exploration and processing using NLP",
+        "Develop LLM and RAG architectures"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 30.0,
+      "coverage": 0.5,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "LLM"
+      ]
+    },
+    {
+      "id": 7937944068882410195,
+      "source": "Jooble",
+      "title": "Data Scientist Internship (6 months)",
+      "company": "Shift Technology",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Machine Learning",
+        "NLP",
+        "Data Pipelines",
+        "Object-Oriented Programming",
+        "Fraud Detection"
+      ],
+      "responsibilities": [
+        "set up data processing pipelines",
+        "calibrate fraud detection models",
+        "conduct R&D on ML",
+        "conduct R&D on NLP",
+        "conduct R&D on image analysis",
+        "support client demos"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 28.0,
+      "coverage": 0.4,
+      "matched": [
+        "Machine Learning",
+        "NLP"
+      ],
+      "gaps": [
+        "Data Pipelines",
+        "Object-Oriented Programming",
+        "Fraud Detection"
+      ]
+    },
+    {
+      "id": 3554825615321911288,
+      "source": "Jooble",
+      "title": "Stage PFE - Data Scientist et Gestion de Projet F/H",
+      "company": "VINCI Energies",
+      "location": "Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Data Science",
+        "NLP",
+        "Computer Vision",
+        "Time Series",
+        "Machine Learning"
+      ],
+      "responsibilities": [
+        "Develop a data science project",
+        "Participate in project management"
+      ],
+      "experience_required": "Final year student",
+      "compensation_mentioned": "",
+      "score": 28.0,
+      "coverage": 0.4,
+      "matched": [
+        "NLP",
+        "Machine Learning"
+      ],
+      "gaps": [
+        "Data Science",
+        "Computer Vision",
+        "Time Series"
+      ]
+    },
+    {
+      "id": 6790445799979206990,
+      "source": "Jooble",
+      "title": "STAGE IA, Data & Santé",
+      "company": "BeTomorrow",
+      "location": "Bordeaux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "machine learning",
+        "LLM-based assistants",
+        "data pipelines",
+        "data science",
+        "generative AI",
+        "agentic systems",
+        "cloud deployment"
+      ],
+      "responsibilities": [
+        "prototype and evaluate machine learning models",
+        "develop LLM-based assistants",
+        "build data pipelines for sleep disorder analysis",
+        "cloud deployment"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 22.86,
+      "coverage": 0.286,
+      "matched": [
+        "Machine Learning",
+        "Generative AI"
+      ],
+      "gaps": [
+        "LLM-based assistants",
+        "data pipelines",
+        "data science",
+        "agentic systems",
+        "cloud deployment"
+      ]
+    },
+    {
+      "id": -2410941103079413840,
+      "source": "Jooble",
+      "title": "Stage de fin d'études- Ingénieur IA/LLM",
+      "company": "Silae",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "LangChain",
+        "LlamaIndex",
+        "Hugging Face",
+        "Embeddings",
+        "Vector Databases",
+        "NLP",
+        "Machine Learning",
+        "Deep Learning",
+        "Information Retrieval"
+      ],
+      "responsibilities": [
+        "integrating new legal sources",
+        "improving LLM-based retrieval",
+        "conducting RAG experiments",
+        "developing evaluation protocols"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 22.22,
+      "coverage": 0.333,
+      "matched": [
+        "NLP",
+        "Machine Learning",
+        "Deep Learning"
+      ],
+      "gaps": [
+        "LangChain",
+        "LlamaIndex",
+        "Hugging Face",
+        "Embeddings",
+        "Vector Databases",
+        "Information Retrieval"
+      ]
+    },
+    {
+      "id": -757487576631448664,
+      "source": "Jooble",
+      "title": "Stage - Traçabilité des plastiques recyclés par approche...",
+      "company": "LNE",
+      "location": "Trappes, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "analytical chemistry",
+        "polymers",
+        "data science",
+        "machine learning"
+      ],
+      "responsibilities": [
+        "constructing authentication models"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 20.0,
+      "coverage": 0.25,
+      "matched": [
+        "Machine Learning"
+      ],
+      "gaps": [
+        "analytical chemistry",
+        "polymers",
+        "data science"
+      ]
+    },
+    {
+      "id": 4621489837912699658,
+      "source": "Jooble",
+      "title": "Stage : Data Engineer F/H",
+      "company": "",
+      "location": "Tours",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Big Data",
+        "Data Science",
+        "Data analysis",
+        "Data architecture",
+        "IA"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 16.0,
+      "coverage": 0.2,
+      "matched": [
+        "Data Analysis"
+      ],
+      "gaps": [
+        "Big Data",
+        "Data Science",
+        "Data architecture",
+        "IA"
+      ]
+    },
+    {
+      "id": 152141552243218268,
+      "source": "Jooble",
+      "title": "Stage : Data Engineer F/H",
+      "company": "",
+      "location": "Montpellier",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Big Data",
+        "Data Science",
+        "Data Analysis",
+        "Data Architecture",
+        "AI"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 16.0,
+      "coverage": 0.2,
+      "matched": [
+        "Data Analysis"
+      ],
+      "gaps": [
+        "Big Data",
+        "Data Science",
+        "Data Architecture",
+        "AI"
+      ]
+    },
+    {
+      "id": -5966965631149887350,
+      "source": "Jooble",
+      "title": "Stage Data Scientist IA - Agentic RAG over Heterogeneous...",
+      "company": "ChapsVision",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "AI",
+        "Data Science",
+        "NLP",
+        "Software Engineering"
+      ],
+      "responsibilities": [
+        "Develop new methods for accessing knowledge using LLMs",
+        "Develop a natural language engine"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 15.0,
+      "coverage": 0.25,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "AI",
+        "Data Science",
+        "Software Engineering"
+      ]
+    },
+    {
+      "id": 7619157904491207420,
+      "source": "Jooble",
+      "title": "Final year internship - Data Scientist & AI Consultant",
+      "company": "Sia",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "NLP",
+        "GenAI",
+        "Computer Vision",
+        "Time Series"
+      ],
+      "responsibilities": [],
+      "experience_required": "Final-year student",
+      "compensation_mentioned": "",
+      "score": 15.0,
+      "coverage": 0.25,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "GenAI",
+        "Computer Vision",
+        "Time Series"
+      ]
+    },
+    {
+      "id": 974041656060870158,
+      "source": "Jooble",
+      "title": "Final year internship - Marketing Data Scientist",
+      "company": "Sia",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Data Science",
+        "AI",
+        "NLP",
+        "Marketing Mix Modelling",
+        "recommandations"
+      ],
+      "responsibilities": [
+        "Conduct data and content analysis using NLP, Marketing Mix Modelling, and recommendations",
+        "Monitor publications to stay updated on Data Science and AI advancements"
+      ],
+      "experience_required": "Final year student",
+      "compensation_mentioned": "",
+      "score": 12.0,
+      "coverage": 0.2,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "Data Science",
+        "AI",
+        "Marketing Mix Modelling",
+        "recommandations"
+      ]
+    },
+    {
+      "id": 6703508548767393521,
+      "source": "Jooble",
+      "title": "Stage - Data Scientist H/F",
+      "company": "Crédit Agricole S.A.",
+      "location": "Montrouge, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Data Science",
+        "deep learning",
+        "development",
+        "Git",
+        "MLFlow",
+        "S3",
+        "databases"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 8.57,
+      "coverage": 0.143,
+      "matched": [
+        "Deep Learning"
+      ],
+      "gaps": [
+        "Data Science",
+        "development",
+        "Git",
+        "MLFlow",
+        "S3",
+        "databases"
+      ]
+    },
+    {
+      "id": -5824869799532250537,
+      "source": "Jooble",
+      "title": "Stage - Data Scientist - F/H",
+      "company": "La Banque Postale",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "mathematics",
+        "computer science",
+        "data science",
+        "computer vision",
+        "programming",
+        "OCR",
+        "NLP",
+        "image recognition"
+      ],
+      "responsibilities": [
+        "Integrate into the Data pole for IA activities (OCR, NLP, etc.)",
+        "Industrialize an OCR project"
+      ],
+      "experience_required": "End of studies (6 months)",
+      "compensation_mentioned": "",
+      "score": 7.5,
+      "coverage": 0.125,
+      "matched": [
+        "NLP"
+      ],
+      "gaps": [
+        "mathematics",
+        "computer science",
+        "data science",
+        "computer vision",
+        "programming",
+        "OCR",
+        "image recognition"
+      ]
+    },
+    {
+      "id": -462573316910509842,
+      "source": "Jooble",
+      "title": "Stage 2027 - Data Scientist / Data Engineer H/F",
+      "company": "Crédit Agricole Nord Est",
+      "location": "Marne (51)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Understand the platform architecture"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -3730082011646320333,
+      "source": "Jooble",
+      "title": "Stage - Data Engineer F/M",
+      "company": "Betclic Group",
+      "location": "Bordeaux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 7816303529722591241,
+      "source": "Jooble",
+      "title": "Stage de fin d'étude Data Engineer H/F",
+      "company": "IPPON Technologies",
+      "location": "Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Industrializing data platforms",
+        "Optimizing ELT processes",
+        "Collaborating with Data Scientists and IA Engineers on industrialization topics"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 7470463955293581086,
+      "source": "Jooble",
+      "title": "Stage - Data Engineer - Services Financiers - Nantes",
+      "company": "Sopra Steria",
+      "location": "Loire-Atlantique",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -1571750554173899674,
+      "source": "Jooble",
+      "title": "internship 6 months data and ia engineer",
+      "company": "Sanofi",
+      "location": "Lyon",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 8585174028748187742,
+      "source": "Jooble",
+      "title": "Stage Data Engineer (H/F)",
+      "company": "Groupe SII",
+      "location": "Canton de Lille-Nord",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 8063378482950889359,
+      "source": "Jooble",
+      "title": "Stage de fin d'étude - Data Engineer H/F",
+      "company": "Ippon Technologies",
+      "location": "Paris 16e",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 8535753889236304712,
+      "source": "Jooble",
+      "title": "Stage - Data Engineer / Data & IA (H/F)",
+      "company": "Generali",
+      "location": "Saint-Denis",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "exploit data to create and multiply value for clients and distribution networks",
+        "develop analysis and anticipation tools",
+        "work on insurance products for Generali France"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -6305072961690675393,
+      "source": "Jooble",
+      "title": "Data & AI Engineer - stage de fin d'études - Paris - Theodo Data & IA",
+      "company": "theodo",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -1705146836301055155,
+      "source": "Jooble",
+      "title": "Stage data engineer : extration automatisée de données appliquée à l'écologie industrielle F/H",
+      "company": "EDF",
+      "location": "Seine-et-Marne (77)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Software development and good programming practices",
+        "Data science and data manipulation"
+      ],
+      "responsibilities": [
+        "Automated data extraction applied to industrial ecology"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Software development and good programming practices",
+        "Data science and data manipulation"
+      ]
+    },
+    {
+      "id": -5441579584465642308,
+      "source": "Jooble",
+      "title": "STAGE DATA ENGINEER - MODERNISATION DE PIPELINE DATA SQL SUR GCP (DATAFORM) F/H",
+      "company": "",
+      "location": "Haute-Garonne (31)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -2592251654114648144,
+      "source": "Jooble",
+      "title": "Stage Data Scientist / AI Engineer - GenAI & Retail (f/m/d)",
+      "company": "Decathlon Digital FR",
+      "location": "Nantes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 5581720809451612991,
+      "source": "Jooble",
+      "title": "Stage de fin d'étude Data Engineer H/F",
+      "company": "IPPON Technologies",
+      "location": "Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "industrializing data platforms",
+        "optimizing ELT processes",
+        "collaborating with data scientists and IA engineers on industrialization topics"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -6366502808097678747,
+      "source": "Jooble",
+      "title": "Stage - Data Engineer F/H",
+      "company": "VISEO",
+      "location": "Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Cloud technologies"
+      ],
+      "responsibilities": [
+        "Developing skills as a future Data Engineer in a client context"
+      ],
+      "experience_required": "first internship experience in the Data field",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Cloud technologies"
+      ]
+    },
+    {
+      "id": -1826416953220627217,
+      "source": "Jooble",
+      "title": "Stage - Data & IA Engineer — Data Factory (H/F/X) - Mode - Février ou Mars 2027",
+      "company": "",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 5504849191163455107,
+      "source": "Jooble",
+      "title": "Stage de fin d’étude - Ingénieur(e) IA/ML - Exploration et prototypage de solutions de Machine Learning",
+      "company": "CS GROUP",
+      "location": "Hauts-de-Seine (92)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Participate in the evaluation of solutions",
+        "Design and prototype AI models"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -3052871616426168295,
+      "source": "Jooble",
+      "title": "STAGE 2027 - Déploiement de l'intelligence artificielle dans les métiers programme (ALL GENDER)",
+      "company": "AIRBUS",
+      "location": "Saint-Nazaire, 44600",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -5547875536951832562,
+      "source": "Jooble",
+      "title": "STAGE 2027 - Déploiement de l'intelligence artificielle dans les métiers programme (ALL GENDER)",
+      "company": "Airbus Atlantic",
+      "location": "Saint-Nazaire, 44600",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 5030181403566706821,
+      "source": "Jooble",
+      "title": "Stagiaire IA et Automatisation du Pilotage Produit - F/H",
+      "company": "MONEXT",
+      "location": "Aix-en-Provence",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "intelligence artificielle"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "intelligence artificielle"
+      ]
+    },
+    {
+      "id": -4352537745935852307,
+      "source": "Jooble",
+      "title": "FR - Stage Intelligence Artificielle (Talent Program)",
+      "company": "Valtech",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -2806587990572047643,
+      "source": "Jooble",
+      "title": "PFE Ingénieur études de prix F/H - Optimisation des réponses aux appels d'offres grâce à l'IA",
+      "company": "VINCI Construction",
+      "location": "Volvic, Puy-de-Dôme",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Artificial Intelligence"
+      ],
+      "responsibilities": [
+        "Preparing responses to tenders",
+        "Optimizing responses using AI"
+      ],
+      "experience_required": "Master 2 spécialisation Génie Civil, TP",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "id": -3710442525777411669,
+      "source": "Jooble",
+      "title": "Stage en Intelligence artificielle et automatisation F/H",
+      "company": "Carso LSEHL",
+      "location": "Vénissieux, Rhône",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Artificial Intelligence",
+        "Automation"
+      ],
+      "responsibilities": [
+        "Actively participate in innovative and concrete projects"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Artificial Intelligence",
+        "Automation"
+      ]
+    },
+    {
+      "id": 4056269934633683848,
+      "source": "Jooble",
+      "title": "STAGE - Ingénieure / Ingénieur en Data & Intelligence Artificielle",
+      "company": "ArianeGroup",
+      "location": "Les Mureaux, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Optimisation de la plateforme data"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 186972837951884886,
+      "source": "Jooble",
+      "title": "Stage Ingénieur.e Intelligence Artificielle",
+      "company": "Groupe SII",
+      "location": "La Défense",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Master 2",
+        "formation d'ingénieur en informatique",
+        "intelligence artificielle",
+        "data",
+        "développement logiciel"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Master 2",
+        "formation d'ingénieur en informatique",
+        "intelligence artificielle",
+        "data",
+        "développement logiciel"
+      ]
+    },
+    {
+      "id": -1450085226275361627,
+      "source": "Jooble",
+      "title": "Stage - Intelligence artificielle pour l'optimisation et...",
+      "company": "LNE",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "developing AI solutions",
+        "exploring use cases",
+        "intelligent analysis of files"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 2586569607871567,
+      "source": "Jooble",
+      "title": "CS26 Stage - Bac+5 - Digitalisation & Intelligence Artificielle des processus d’innovation (H/F)",
+      "company": "RENAULT s.a.s.",
+      "location": "Guyancourt, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Digitalisation",
+        "Intelligence Artificielle"
+      ],
+      "responsibilities": [
+        "evolve innovation practices of the Group",
+        "capitalize on experience from Futurama projects"
+      ],
+      "experience_required": "Bac+5",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Digitalisation",
+        "Intelligence Artificielle"
+      ]
+    },
+    {
+      "id": -8123716115889369924,
+      "source": "Jooble",
+      "title": "STAGE - Automatisation des Tests Logiciels par IA Générative - F/H",
+      "company": "THALES",
+      "location": "Bordeaux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "informatique",
+        "développement logiciel"
+      ],
+      "responsibilities": [
+        "Exploring the application of generative AI in software testing automation"
+      ],
+      "experience_required": "2 à 3 mois",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "informatique",
+        "développement logiciel"
+      ]
+    },
+    {
+      "id": 5576004564817014502,
+      "source": "Jooble",
+      "title": "Stage - Ingénieur Surveillance de l'Espace et Analyse de Données Spatiales - F/H - F/H",
+      "company": "THALES",
+      "location": "Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "intelligence artificielle",
+        "intelligence humaine"
+      ],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "intelligence artificielle",
+        "intelligence humaine"
+      ]
+    },
+    {
+      "id": -5827216595030864991,
+      "source": "Jooble",
+      "title": "STAGE - Développement et industrialisation de l'IA pour la formation - F/H",
+      "company": "THALES",
+      "location": "Vélizy-Villacoublay, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "create pedagogical content",
+        "improve relevance"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 8420323517001980418,
+      "source": "Jooble",
+      "title": "STAGE - Ingénieur en Intelligence Artificielle (H/F)",
+      "company": "OPmobility",
+      "location": "Sainte-Julie, 01150",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 4645491697125830644,
+      "source": "Jooble",
+      "title": "STAGE - Ingénieur Mise en correspondance d’images par deep Learning - F/H",
+      "company": "THALES",
+      "location": "Élancourt, Yvelines",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Study algorithms for image matching using deep learning",
+        "Work with georeferenced data (maps)"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -5807680470059925514,
+      "source": "Jooble",
+      "title": "STAGE - Structure produit - F / H",
+      "company": "THALES",
+      "location": "Massy, Essonne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -610169050960867977,
+      "source": "Jooble",
+      "title": "Développeur IA Python / JavaScript",
+      "company": "SG",
+      "location": "Lille",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 2727381521081331500,
+      "source": "Jooble",
+      "title": "Stage - Intelligence Artificielle au service des métiers de l'Optimisation Énergétique F/H",
+      "company": "EDF",
+      "location": "Seine-Saint-Denis (93)",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Work on concrete use cases",
+        "Collaborate with business and technical teams"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -8517795534466298294,
+      "source": "Jooble",
+      "title": "STAGE - Data Analyst F/H",
+      "company": "THALES",
+      "location": "Orléans",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -1886776223327273310,
+      "source": "Jooble",
+      "title": "Stage - Validation de modèles d’intelligence artificielle",
+      "company": "SCOR",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Statistics",
+        "Mathematics",
+        "Applied Mathematics"
+      ],
+      "responsibilities": [
+        "Contribute to the independent validation of AI and machine learning models",
+        "Analyze statistical or mathematical aspects"
+      ],
+      "experience_required": "6 months",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Statistics",
+        "Mathematics",
+        "Applied Mathematics"
+      ]
+    },
+    {
+      "id": -289638286184165750,
+      "source": "Jooble",
+      "title": "Stage de fin d’étude - Ingénieur(e) IA/ML - Exploration et prototypage de solutions de Machine Learning",
+      "company": "Sopra Steria",
+      "location": "Le Plessis-Robinson, Hauts-de-Seine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "final year student",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 705837708374155054,
+      "source": "Jooble",
+      "title": "STAGE - Ingénieur - Implémentation d’un filtre de navigation et intégration de machine learning - F/H",
+      "company": "Thales Avs France Sas",
+      "location": "Valence, Drôme",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "Implementation of navigation functions",
+        "Development of a demonstrator/PoC",
+        "Integration of machine learning and deep learning solutions for symmetry detection"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -8618133898977713631,
+      "source": "Jooble",
+      "title": "Stagiaire réseaux optiques - détection préventive par...",
+      "company": "IMS Networks",
+      "location": "Castres, 81100, Tarn",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -7984307112428511571,
+      "source": "Jooble",
+      "title": "STAGE - Ingénieur en détection d’attaques adverses en temps réel : scores de confiance en Machine Learning (H/F) - 6 mois",
+      "company": "Thales",
+      "location": "Palaiseau, Essonne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": -7596449296414094399,
+      "source": "Jooble",
+      "title": "Analyste IA générative et agentique - Stage (H/F)",
+      "company": "AI Builders",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Understanding of AI and Machine Learning",
+        "Strong interest in Generative and Agentive AI"
+      ],
+      "responsibilities": [],
+      "experience_required": "6 months",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Understanding of AI and Machine Learning",
+        "Strong interest in Generative and Agentive AI"
+      ]
+    },
+    {
+      "id": 8588001722172949668,
+      "source": "Jooble",
+      "title": "Data scientist risque TPE F/H",
+      "company": "Bpifrance",
+      "location": "Maisons-Alfort, Val-de-Marne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [
+        "Data Science/Statistiques",
+        "statistical knowledge of main algorithms"
+      ],
+      "responsibilities": [
+        "Extract information from texts using NLP and LLM algorithms"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Data Science/Statistiques",
+        "statistical knowledge of main algorithms"
+      ]
+    },
+    {
+      "id": -8677802425181548003,
+      "source": "Jooble",
+      "title": "Data Scientist Internship (6 months)",
+      "company": "Shift Technology",
+      "location": "Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "id": 8249611659358739783,
+      "source": "Jooble",
+      "title": "Stage - Applied Research in GenAI / NLP F/M",
+      "company": "Betclic Group",
+      "location": "Bordeaux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": false,
+      "required_skills": [],
+      "responsibilities": [
+        "map state-of-the-art LLM-assisted clustering and steerable embeddings",
+        "design evaluation protocols",
+        "run controlled experiments comparing clustering pipelines",
+        "write up research notes for the team and business stakeholders"
+      ],
+      "experience_required": "",
+      "compensation_mentioned": "",
+      "score": 0,
+      "coverage": 0,
+      "matched": [],
+      "gaps": []
+    }
+  ],
+  "top_skill_gaps": [
+    {
+      "skill": "Data Science",
+      "count": 7
+    },
+    {
+      "skill": "LLM",
+      "count": 3
+    },
+    {
+      "skill": "data science",
+      "count": 3
+    },
+    {
+      "skill": "AI",
+      "count": 3
+    },
+    {
+      "skill": "intelligence artificielle",
+      "count": 3
+    },
+    {
+      "skill": "Cloud",
+      "count": 2
+    },
+    {
+      "skill": "Computer Vision",
+      "count": 2
+    },
+    {
+      "skill": "Time Series",
+      "count": 2
+    },
+    {
+      "skill": "Big Data",
+      "count": 2
+    },
+    {
+      "skill": "Artificial Intelligence",
+      "count": 2
+    }
+  ],
+  "top_matched_skills": [
+    {
+      "skill": "Machine Learning",
+      "count": 14,
+      "level": 4
+    },
+    {
+      "skill": "NLP",
+      "count": 14,
+      "level": 3
+    },
+    {
+      "skill": "Python",
+      "count": 8,
+      "level": 4
+    },
+    {
+      "skill": "Deep Learning",
+      "count": 5,
+      "level": 3
+    },
+    {
+      "skill": "SQL",
+      "count": 2,
+      "level": 3
+    },
+    {
+      "skill": "RAG",
+      "count": 2,
+      "level": 3
+    },
+    {
+      "skill": "Data Analysis",
+      "count": 2,
+      "level": 4
+    },
+    {
+      "skill": "Reinforcement Learning",
+      "count": 1,
+      "level": 3
+    },
+    {
+      "skill": "Generative AI",
+      "count": 1,
+      "level": 4
+    }
+  ],
+  "n_offers_with_compensation": 0
+}
