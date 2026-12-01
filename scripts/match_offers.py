@@ -26,7 +26,7 @@ def score_offer(profile, required_skills):
         normalized_skill = skill.strip().casefold()
 
         if normalized_skill in normalized_profile:
-            matched.append(skill)
+            matched.append(normalized_profile[normalized_skill])
         else:
             gaps.append(skill)
 
