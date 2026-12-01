@@ -137,9 +137,7 @@ def main():
         f"({len(results)} offers)"
     )
 
-    public_results = [
-        r for r in results if r.get("publishable", False)
-    ]
+   public_results = results
 
     os.makedirs("docs/data", exist_ok=True)
 
