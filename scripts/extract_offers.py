@@ -1,165 +1,148 @@
 
 import json
+import os
+import time
 import requests
-
-from pathlib import Path
-from datetime import datetime, timezone
-
 
 # --------------------------------------------------
 # CONFIGURATION
 # --------------------------------------------------
 
-OLLAMA_URL = "http://localhost:11434/api/generate"
+OLLAMA_URL = "http://127.0.0.1:11434/api/generate"
 MODEL = "qwen3:8b"
 
-INPUT_FILE = Path("data/offers/raw_offers.json")
-OUTPUT_FILE = Path("data/offers/extracted_offers.json")
+INPUT_FILE = "data/offers/raw_offers.json"
+OUTPUT_FILE = "data/offers/structured_offers.json"
 
 
 # --------------------------------------------------
-# OLLAMA EXTRACTION
+# EXTRACTION PROMPT
 # --------------------------------------------------
 
-def extract_skills(offer):
-    """Extract structured information from one job offer."""
-
-    title = offer.get("title", "")
-    description = offer.get("snippet", "")
-    company = offer.get("company", "")
+def extract_offer(offer):
 
     prompt = f"""
-You are an expert in recruitment and technical skill extraction.
+You are an expert recruitment analyst.
 
-Analyze the following internship offer.
+Analyze this internship offer and extract the requested information.
 
-Title: {title}
-Company: {company}
-Description: {description}
+Title: {offer.get("title", "")}
+Company: {offer.get("company", "")}
+Location: {offer.get("location", "")}
+Description: {offer.get("snippet", "")}
 
-Extract the information and return ONLY valid JSON with this structure:
+Return ONLY valid JSON with this exact structure:
 
 {{
-    "technical_skills": [],
-    "soft_skills": [],
-    "tools": [],
-    "missions": [],
-    "experience_level": "",
-    "education": ""
+    "required_skills": [],
+    "responsibilities": [],
+    "experience_required": "",
+    "compensation_mentioned": ""
 }}
 
 Rules:
 - Extract only information explicitly mentioned or clearly required.
-- Do not invent skills or requirements.
-- Use English for the extracted labels.
+- Do not invent skills, responsibilities or requirements.
+- Use English.
 - Use empty lists or empty strings when information is unavailable.
-- Return valid JSON only.
+- Do not extract the title, company or location.
 """
 
-    payload = {
-        "model": MODEL,
-        "prompt": prompt,
-        "stream": False,
-        "format": "json",
-        "options": {
-            "temperature": 0
-        }
-    }
-
-    response = requests.post(
-        OLLAMA_URL,
-        json=payload,
-        timeout=180
-    )
-
-    response.raise_for_status()
-
-    result = response.json()
-    extracted_text = result.get("response", "{}")
-
-    return json.loads(extracted_text)
+    return prompt
 
 
 # --------------------------------------------------
-# PROCESS ALL OFFERS
+# CALL OLLAMA
 # --------------------------------------------------
 
-def process_offers(offers):
-    """Process all offers using the local LLM."""
+def call_ollama(prompt, retries=3, backoff=5):
 
-    extracted_offers = []
-
-    total = len(offers)
-
-    for index, offer in enumerate(offers, start=1):
-
-        print(f"Processing offer {index}/{total}: {offer.get('title', 'Unknown')}")
+    for attempt in range(retries):
 
         try:
-            extracted_data = extract_skills(offer)
+            response = requests.post(
+                OLLAMA_URL,
+                json={
+                    "model": MODEL,
+                    "prompt": prompt,
+                    "format": "json",
+                    "stream": False
+                },
+                proxies={"http": None, "https": None},
+                timeout=(10, 120)
+            )
 
-            enriched_offer = {
-                **offer,
-                "extracted_skills": extracted_data
-            }
+            response.raise_for_status()
 
-            extracted_offers.append(enriched_offer)
+            result = response.json()
+            return json.loads(result.get("response", "{}"))
 
-        except requests.RequestException as error:
-            print(f"API error: {error}")
+        except (requests.RequestException, json.JSONDecodeError) as error:
 
-        except (json.JSONDecodeError, ValueError) as error:
-            print(f"Invalid JSON response: {error}")
+            print(f"Ollama attempt {attempt + 1}/{retries} failed: {error}")
 
-    return extracted_offers
+            if attempt < retries - 1:
+                time.sleep(backoff)
 
-
-# --------------------------------------------------
-# SAVE RESULTS
-# --------------------------------------------------
-
-def save_results(offers):
-    """Save extracted offers into a JSON file."""
-
-    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-
-    data = {
-        "source": "Jooble + Ollama",
-        "model": MODEL,
-        "processed_at": datetime.now(timezone.utc).isoformat(),
-        "total_processed": len(offers),
-        "offers": offers
+    return {
+        "required_skills": [],
+        "responsibilities": [],
+        "experience_required": "",
+        "compensation_mentioned": ""
     }
 
-    with OUTPUT_FILE.open("w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=4)
-
-    print(f"\nExtraction completed.")
-    print(f"Offers processed: {len(offers)}")
-    print(f"Output: {OUTPUT_FILE}")
-
 
 # --------------------------------------------------
-# MAIN
+# PROCESS OFFERS
 # --------------------------------------------------
 
 def main():
 
-    if not INPUT_FILE.exists():
-        raise FileNotFoundError(
-            f"Input file not found: {INPUT_FILE}"
-        )
+    with open(INPUT_FILE, "r", encoding="utf-8") as file:
+        raw_data = json.load(file)
 
-    with INPUT_FILE.open("r", encoding="utf-8") as file:
-        data = json.load(file)
+    offers = raw_data.get("offers", [])
 
-    offers = data.get("offers", [])
+    print(f"Loaded {len(offers)} Jooble offers.")
 
-    print(f"Loaded {len(offers)} offers.")
+    structured_offers = []
 
-    extracted_offers = process_offers(offers)
+    for index, offer in enumerate(offers, start=1):
 
-    save_results(extracted_offers)
+        print(f"Processing offer {index}/{len(offers)}")
+
+        prompt = extract_offer(offer)
+        extracted = call_ollama(prompt)
+
+        structured_offer = {
+            "id": offer.get("id", offer.get("link", "")),
+            "source": "Jooble",
+            "title": offer.get("title", ""),
+            "company": offer.get("company", ""),
+            "location": offer.get("location", ""),
+            "is_apprenticeship": False,
+            "accessible_disability": False,
+            "publishable": False,
+            "required_skills": extracted.get("required_skills", []),
+            "responsibilities": extracted.get("responsibilities", []),
+            "experience_required": extracted.get("experience_required", ""),
+            "compensation_mentioned": extracted.get("compensation_mentioned", "")
+        }
+
+        structured_offers.append(structured_offer)
+
+    output_data = {
+        "source": "Jooble",
+        "model": MODEL,
+        "total_offers": len(structured_offers),
+        "offers": structured_offers
+    }
+
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
+        json.dump(output_data, file, ensure_ascii=False, indent=4)
+
+    print(f"\nExtraction completed: {len(structured_offers)} offers.")
+    print(f"Output saved to: {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
