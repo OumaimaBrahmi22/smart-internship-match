@@ -11,7 +11,7 @@ import requests
 OLLAMA_URL = "http://127.0.0.1:11434/api/generate"
 MODEL = "qwen3:8b"
 
-INPUT_FILE = "data/offers/raw_offers.json"
+INPUT_FILE = "data/offers/merged_offers.json"
 OUTPUT_FILE = "data/offers/structured_offers.json"
 
 
