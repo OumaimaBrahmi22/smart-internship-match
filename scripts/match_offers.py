@@ -136,8 +136,7 @@ def main():
         f"Wrote data/offers/matches_all_local.json "
         f"({len(results)} offers)"
     )
-
-   public_results = results
+    public_results = results
 
     os.makedirs("docs/data", exist_ok=True)
 
